@@ -1,0 +1,26 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+  mode: "debug" # debug, release, test
+
+plugin:
+  directory: "./plugins"
+  auto_load: true
+  max_concurrent: 10
+
+hardware:
+  # TODO: 根据您的硬件配置填写
+  device_type: "dvs_acquisition_card"
+  channels: 8
+  sample_rate: 1000
+
+data:
+  # TODO: 根据您的数据需求配置
+  buffer_size: 10240
+  storage_path: "./data"
+
+logging:
+  level: "info" # trace, debug, info, warn, error, fatal
+  format: "json" # json, text
+  output: "stdout" # stdout, file
+  file_path: "./logs/dvsd.log"
